@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>As The Year Ends | Sam(bakkoda)</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <p>DECEMBER 2026 · A YEAR-END REFLECTION</p>
+    </header>
+
+
+    <main>
+
+        <!-- WELCOME PAGE -->
+        <section id="welcome" class="hero">
+
+            <p class="small-heading">
+                BEFORE THE NEXT CHAPTER BEGINS
+            </p>
+
+            <h1>AS THE YEAR ENDS.</h1>
+
+            <div class="years">
+                <span>TWENTY TWENTY-SIX</span>
+                <span>TWENTY TWENTY-SEVEN</span>
+            </div>
+
+            <h2>
+                Every ending has a story.<br>
+                Every memory has a meaning.
+            </h2>
+
+            <p class="intro">
+                A year of moments, people, lessons and feelings.
+                Before it becomes a memory, let's take a moment
+                to look back at our journey together.
+            </p>
+
+            <button onclick="startReflection()">
+                BEGIN OUR STORY ↗
+            </button>
+
+        </section>
+
+
+        <!-- MONTH-WISE MEMORIES PAGE -->
+        <section id="memories" class="reflection hidden">
+
+            <p id="month" class="month-label">
+                JANUARY · 01
+            </p>
+
+            <h2 id="memoryTitle">
+                A quiet beginning
+            </h2>
+
+            <p id="memoryStory" class="memory-story">
+                Our year started with very little communication.
+            </p>
+
+            <div class="navigation">
+
+                <button
+                    class="back"
+                    onclick="previousMemory()">
+                    ← BACK
+                </button>
+
+                <button
+                    id="nextButton"
+                    onclick="nextMemory()">
+                    NEXT MONTH →
+                </button>
+
+            </div>
+
+            <p id="progress">
+                1 / 12
+            </p>
+
+        </section>
+
+
+        <!-- FINAL PAGE -->
+        <section id="final" class="hero hidden">
+
+            <p class="small-heading">
+                BEFORE WE SAY GOODBYE TO 2026
+            </p>
+
+            <h1>WE MADE IT.</h1>
+
+            <h2>
+                Different months.<br>
+                Different situations.<br>
+                Still the same friendship.
+            </h2>
+
+            <p class="intro">
+                We fought, laughed, made memories,
+                hurt each other and sometimes
+                misunderstood each other.
+
+                But somehow, we are still here.
+
+                Thank you for being part of my 2026, sam(bakkoda)
+            </p>
+
+            <h2>
+                Let's make 2027 even more memorable. ❤️
+            </h2>
+
+            <p class="signature">
+                With love, your bestie.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

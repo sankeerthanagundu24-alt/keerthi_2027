@@ -1,0 +1,183 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f2eb;
+    color: #25251f;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    padding: 25px 8%;
+    border-bottom: 1px solid #d8d4ca;
+}
+
+header p {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #77766d;
+}
+
+main {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.hero,
+.reflection {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.small-heading {
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    color: #858176;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 8vw, 85px);
+    font-weight: 500;
+    letter-spacing: -3px;
+}
+
+.years {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 25px 0;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #8c887d;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 30px 0 15px;
+}
+
+.intro {
+    max-width: 480px;
+    margin: 0 auto;
+    line-height: 1.9;
+    color: #77766d;
+}
+
+button {
+    margin-top: 30px;
+    padding: 16px 28px;
+    background: #25251f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #77766d;
+}
+
+.month-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #938b7c;
+    margin-bottom: 25px;
+}
+
+.memory-story {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #625e54;
+    margin: 25px 0;
+}
+
+.reflection h2 {
+    font-size: 27px;
+    margin: 25px 0;
+}
+
+textarea {
+    width: 90%;
+    min-height: 130px;
+    padding: 15px;
+    background: transparent;
+    border: 1px solid #c9c2b5;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #77766d;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.back {
+    background: transparent;
+    color: #25251f;
+    border: 1px solid #25251f;
+}
+
+#progress {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #938b7c;
+    margin-top: 20px;
+}
+
+.signature {
+    margin-top: 30px;
+    color: #77766d;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    .years {
+        gap: 15px;
+    }
+
+    .memory-story {
+        font-size: 17px;
+    }
+
+    textarea {
+        width: 100%;
+    }
+}
+
